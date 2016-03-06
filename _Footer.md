@@ -1,1 +1,1 @@
-w[IoTTech](http://www.iottech.dk) 
+[IoTTech](http://www.iottech.dk) 
